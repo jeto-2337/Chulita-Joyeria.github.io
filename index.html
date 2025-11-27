@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chulita Joyería - Joyería Elegante y Moderna</title>
+    <meta name="description" content="Descubre la colección única de Chulita Joyería. Pulseras, collares, anillos y aretes con diseños modernos y elegantes.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/chatbot.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-content">
+                    <a href="index.html" class="logo">Chulita Joyería</a>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="empresa.html">Nuestra Empresa</a></li>
+                        <li class="cart-icon">
+                            <a href="#" id="cart-toggle">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="cart-count">0</span>
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-gem"></i>
+                    <span>Joyería Única y Elegante</span>
+                </div>
+                <h1>Brilla con <span class="text-gold">Chulita</span></h1>
+                <p>Descubre piezas únicas que realzan tu belleza natural. Elegancia, calidad y estilo en cada detalle.</p>
+                <div class="hero-buttons">
+                    <a href="catalogo.html" class="btn btn-primary">Descubre la Colección</a>
+                    <a href="#novedades" class="btn btn-secondary">Ver Novedades</a>
+                </div>
+                <p class="hero-quote">"Cada pieza cuenta tu historia"</p>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator"></div>
+    </section>
+
+    <!-- Sección Sobre Chulita -->
+    <section class="about-preview">
+        <div class="container">
+            <div class="section-header">
+                <h2>Sobre Chulita</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-content">
+                <p>En <span class="text-gold">Chulita Joyería</span>, creemos que cada mujer merece brillar con luz propia. Nuestras piezas son más que accesorios: son expresiones de tu personalidad, tu estilo y tu esencia única.</p>
+                <p>Diseñamos joyería con materiales de calidad, acabados impecables y diseños modernos que se adaptan a tu vida diaria. Desde lo casual hasta lo elegante, tenemos la pieza perfecta para cada momento.</p>
+                <a href="empresa.html" class="btn btn-outline">Conoce más sobre nosotros</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Catálogo -->
+    <section class="catalog-preview">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestra Colección</h2>
+                <p>Explora nuestras categorías y encuentra la pieza perfecta que refleja tu personalidad</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Pulseras">
+                        <div class="category-overlay"></div>
+                        <h3>Pulseras</h3>
+                    </div>
+                    <div class="category-info">
+                        <p>Elegancia en tu muñeca. Pulseras delicadas y sofisticadas que complementan cualquier look.</p>
+                        <a href="catalogo.html?category=pulseras" class="btn btn-outline">Explorar Pulseras</a>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Collares">
+                        <div class="category-overlay"></div>
+                        <h3>Collares</h3>
+                    </div>
+                    <div class="category-info">
+                        <p>Diseños que capturan miradas. Collares modernos y versátiles que realzan tu cuello con estilo.</p>
+                        <a href="catalogo.html?category=collares" class="btn btn-outline">Explorar Collares</a>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Anillos">
+                        <div class="category-overlay"></div>
+                        <h3>Anillos</h3>
+                    </div>
+                    <div class="category-info">
+                        <p>Brillos que cuentan historias. Anillos únicos que resaltan la belleza de tus manos con detalles exquisitos.</p>
+                        <a href="catalogo.html?category=anillos" class="btn btn-outline">Explorar Anillos</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrito de Compras -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Tu Carrito</h3>
+            <button class="close-cart" id="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Los productos se agregarán aquí dinámicamente -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <button class="btn btn-primary" id="checkout-btn">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container" id="chatbot-container">
+        <div class="chatbot-header">
+            <h4>Asistente Chulita</h4>
+            <button class="close-chatbot" id="close-chatbot">&times;</button>
+        </div>
+        <div class="chatbot-messages" id="chatbot-messages">
+            <div class="message bot-message">
+                <p>¡Hola! Soy tu asistente de Chulita Joyería. ¿En qué puedo ayudarte hoy?</p>
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbot-input" placeholder="Escribe tu mensaje...">
+            <button id="send-message"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <!-- Botón flotante del chatbot -->
+    <div class="chatbot-toggle" id="chatbot-toggle">
+        <i class="fas fa-robot"></i>
+    </div>
+
+    <!-- Ventana Emergente de Términos y Condiciones -->
+    <div class="modal-overlay" id="terms-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Términos y Condiciones</h2>
+                <button class="close-modal" id="close-terms">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="terms-content">
+                    <h3>Bienvenida a Chulita Joyería</h3>
+                    <p>Al acceder y utilizar nuestro sitio web, aceptas cumplir con los siguientes términos y condiciones. Te recomendamos leerlos detenidamente.</p>
+                    
+                    <h4>1. Aceptación de Términos</h4>
+                    <p>Al utilizar nuestro sitio web, aceptas estos términos y condiciones en su totalidad. Si no estás de acuerdo con alguno de estos términos, por favor no utilices nuestro sitio.</p>
+                    
+                    <h4>2. Uso del Sitio</h4>
+                    <p>El contenido de este sitio es para tu información personal y uso no comercial. Te concedemos una licencia limitada para acceder y hacer uso personal del sitio, pero no para descargar (aparte del caching de página) o modificar cualquier parte del mismo.</p>
+                    
+                    <h4>3. Productos y Servicios</h4>
+                    <p>Todos los productos y servicios están sujetos a disponibilidad. Nos reservamos el derecho de discontinuar cualquier producto en cualquier momento. Los precios de nuestros productos están sujetos a cambio sin previo aviso.</p>
+                    
+                    <h4>4. Propiedad Intelectual</h4>
+                    <p>Todo el contenido incluido en este sitio, como textos, gráficos, logotipos, imágenes, y software, es propiedad de Chulita Joyería y está protegido por las leyes de propiedad intelectual.</p>
+                    
+                    <h4>5. Política de Privacidad</h4>
+                    <p>Tu privacidad es importante para nosotros. Consulta nuestra Política de Privacidad para entender cómo recopilamos, usamos y protegemos tu información personal.</p>
+                    
+                    <h4>6. Limitación de Responsabilidad</h4>
+                    <p>Chulita Joyería no será responsable por ningún daño que surja del uso o la imposibilidad de uso de los materiales en este sitio.</p>
+                    
+                    <h4>7. Ley Aplicable</h4>
+                    <p>Estos términos se regirán e interpretarán de acuerdo con las leyes de México, sin tener en cuenta sus disposiciones sobre conflictos de leyes.</p>
+                    
+                    <div class="terms-checkbox">
+                        <input type="checkbox" id="accept-terms">
+                        <label for="accept-terms">He leído y acepto los términos y condiciones</label>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="decline-terms">No Acepto</button>
+                <button class="btn btn-primary" id="accept-terms-btn" disabled>Aceptar Términos</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Finalizar Compra -->
+    <div class="checkout-modal" id="checkout-modal">
+        <div class="checkout-content">
+            <div class="modal-header">
+                <h2>Finalizar Compra</h2>
+                <button class="close-modal" id="close-checkout">&times;</button>
+            </div>
+            
+            <div class="checkout-steps">
+                <div class="checkout-step active">Información</div>
+                <div class="checkout-step">Pago</div>
+                <div class="checkout-step">Confirmación</div>
+            </div>
+            
+            <form class="checkout-form" id="checkout-form">
+                <div class="form-step active" id="step-1">
+                    <h3>Información de Contacto y Envío</h3>
+                    
+                    <div class="form-group">
+                        <label for="customer-name">Nombre completo *</label>
+                        <input type="text" id="customer-name" required>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="customer-email">Email *</label>
+                            <input type="email" id="customer-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="customer-phone">Teléfono *</label>
+                            <input type="tel" id="customer-phone" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="customer-address">Dirección de envío *</label>
+                        <textarea id="customer-address" rows="3" required></textarea>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="customer-city">Ciudad *</label>
+                            <input type="text" id="customer-city" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="customer-zip">Código Postal *</label>
+                            <input type="text" id="customer-zip" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="shipping-method">Método de envío *</label>
+                        <select id="shipping-method" required>
+                            <option value="">Seleccionar método</option>
+                            <option value="standard">Estándar (3-5 días) - $50 MXN</option>
+                            <option value="express">Express (1-2 días) - $120 MXN</option>
+                            <option value="free">Gratis (Compra mayor a $500)</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-step" id="step-2">
+                    <h3>Método de Pago</h3>
+                    
+                    <div class="payment-methods">
+                        <div class="payment-method" data-method="card">
+                            <i class="fas fa-credit-card"></i>
+                            <div>Tarjeta</div>
+                        </div>
+                        <div class="payment-method" data-method="paypal">
+                            <i class="fab fa-paypal"></i>
+                            <div>PayPal</div>
+                        </div>
+                        <div class="payment-method" data-method="oxxo">
+                            <i class="fas fa-store"></i>
+                            <div>OXXO</div>
+                        </div>
+                        <div class="payment-method" data-method="transfer">
+                            <i class="fas fa-university"></i>
+                            <div>Transferencia</div>
+                        </div>
+                    </div>
+                    
+                    <div id="card-payment" class="payment-details" style="display: none;">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="card-number">Número de tarjeta *</label>
+                                <input type="text" id="card-number" placeholder="1234 5678 9012 3456">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="card-name">Nombre en la tarjeta *</label>
+                                <input type="text" id="card-name">
+                            </div>
+                            <div class="form-group">
+                                <label for="card-expiry">Fecha de expiración *</label>
+                                <input type="text" id="card-expiry" placeholder="MM/AA">
+                            </div>
+                            <div class="form-group">
+                                <label for="card-cvv">CVV *</label>
+                                <input type="text" id="card-cvv" placeholder="123">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-step" id="step-3">
+                    <h3>Resumen del Pedido</h3>
+                    
+                    <div class="order-summary">
+                        <div class="order-items" id="checkout-items">
+                            <!-- Los items del carrito se mostrarán aquí -->
+                        </div>
+                        
+                        <div class="order-totals">
+                            <div class="order-item">
+                                <span>Subtotal:</span>
+                                <span id="checkout-subtotal">$0.00</span>
+                            </div>
+                            <div class="order-item">
+                                <span>Envío:</span>
+                                <span id="checkout-shipping">$0.00</span>
+                            </div>
+                            <div class="order-total">
+                                <span>Total:</span>
+                                <span id="checkout-total">$0.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="order-notes">Notas adicionales (opcional)</label>
+                        <textarea id="order-notes" rows="3" placeholder="Instrucciones especiales para la entrega..."></textarea>
+                    </div>
+                </div>
+                
+                <div class="checkout-actions">
+                    <button type="button" class="btn btn-secondary" id="prev-step">Anterior</button>
+                    <button type="button" class="btn btn-primary" id="next-step">Siguiente</button>
+                    <button type="button" class="btn btn-primary" id="confirm-order" style="display: none;">Confirmar Pedido</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Chulita Joyería</h3>
+                    <p>Joyería moderna y elegante para mujeres que brillan con luz propia.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="empresa.html">Nuestra Empresa</a></li>
+                        <li><a href="#" id="show-terms">Términos y Condiciones</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> hola@chulita.com</li>
+                        <li><i class="fas fa-phone"></i> +52 55 1234 5678</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Tlaxcala, Tlaxcala</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Chulita Joyería. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/chatbot.js"></script>
+</body>
+</html>
